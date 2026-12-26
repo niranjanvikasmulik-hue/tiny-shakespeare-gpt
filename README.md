@@ -5,8 +5,8 @@ A from-scratch character language model in PyTorch. This repository will grow on
 | Day | Stage | Release |
 | --- | --- | --- |
 | 1 | Bigram baseline | Published December 24, 2026 |
-| 2 | Single-head and multi-head causal attention | Scheduled December 25, 2026 |
-| 3 | Stacked GPT, sampling, tests and measured results | Scheduled December 26, 2026 |
+| 2 | Single-head and multi-head causal attention | Published |
+| 3 | Stacked GPT, sampling, tests and measured results | Next stage |
 
 ## Day 1 — bigram
 
@@ -22,7 +22,7 @@ The dataset is from Karpathy’s Tiny Shakespeare file: https://raw.githubuserco
 
 ## What comes next
 
-Day 2 will add masked causal self-attention, first with one head and then with multiple heads.
+Day 2 adds masked causal self-attention, first with one head and then with multiple heads. Run `python day2/attention.py` for the demonstration.
 
 Day 3 will stack transformer blocks, add sampling controls, and publish evaluation results and tests.
 
