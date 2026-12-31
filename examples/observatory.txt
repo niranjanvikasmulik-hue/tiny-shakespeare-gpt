@@ -1,0 +1,23 @@
+MIRA: The dome is turning again. Did you leave the motor running?
+ELI: I turned it off before the rain began.
+MIRA: Then somebody has found the other switch.
+ELI: There is no other switch. I painted the label myself.
+MIRA: Look at the slit in the roof. It is pointing at the garden.
+ELI: Perhaps the telescope wants to see the flowers.
+MIRA: It has spent forty years looking at the stars.
+ELI: Forty years is a long time to stare at the same sky.
+MIRA: Fetch the ladder. I will check the control panel.
+ELI: The ladder is in the room with the maps.
+MIRA: The room with the maps is locked.
+ELI: The key is hanging beside the door to the garden.
+MIRA: You could have said that first.
+ELI: I thought you liked solving small mysteries.
+MIRA: Only the ones that do not make the roof turn.
+ELI: The rain has stopped. I can hear the motor now.
+MIRA: It sounds like a kettle on a quiet stove.
+ELI: I found the switch. There was a note beside it.
+MIRA: What does the note say?
+ELI: It says the garden will be bright at dawn.
+MIRA: Then leave the dome where it is for a moment.
+ELI: I will bring two chairs from the map room.
+MIRA: And something warm to drink while we wait.

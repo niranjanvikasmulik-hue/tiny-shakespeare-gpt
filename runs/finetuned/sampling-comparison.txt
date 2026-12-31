@@ -1,0 +1,19 @@
+temp=0.7, top-k=10                   | temp=1, top-k=none                   | temp=1.3, top-k=20                  
+-------------------------------------+--------------------------------------+-------------------------------------
+ROMEO:                               | ROMEO:                               | ROMEO:
+The may thee, we have not bage we    | The are cause, Eit, lands not a      | Thus hercude.'
+are                                  | mine;                                |
+Thought my fear true to some in the  | Let tell thee with in His teem,      | HENRY VI:
+best.                                | They nothing courself and saveny     | 'The wail, farewell, blood is bid
+                                     | more shake come too's plote?         | witst;
+KING RICHARD III:                    |                                      | Have my nothimselfs, and not saven
+Thy more shall so lay move to        | KING HENRY VI:                       | Of your regot's and dost of the
+present of heart                     | Ah, whom met yea virtue to take; and | necks away;
+The faint in this face: therefore    | with princed to harm thoses he hand  | This a none it deadly.
+she pair appeal of our life.         | my heart,                            |
+This she think your honour, forgones | And eatelly sently bring your hands, | CLEOWESS OVERS:
+ in be passion?                      |  first lo.                           | He grass' dead harms? O Give he not
+                                     |                                      | bid an
+CORIOLANUS:                          | Clarenator:                          | Oftingests; nor neather hast's
+I come, and the love of m            | And I co                             | point,
+                                     |                                      | Which is flarly a a cameluin tem

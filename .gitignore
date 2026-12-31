@@ -1,5 +1,7 @@
 __pycache__/
 *.py[cod]
 .venv/
-data/
-runs/
+data/tiny_shakespeare.txt
+runs/**/*.pt
+!runs/finetuned/best.pt
+*.tmp

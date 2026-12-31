@@ -1,0 +1,70 @@
+{
+  "model": "bigram",
+  "parameters": 4225,
+  "seed": 1337,
+  "text": "data/tiny_shakespeare.txt",
+  "config": {
+    "kind": "bigram",
+    "vocab_size": 65,
+    "block_size": 64,
+    "n_embd": 96,
+    "n_head": 4,
+    "n_layer": 3,
+    "dropout": 0.1
+  },
+  "history": [
+    {
+      "step": 0,
+      "train": 4.738616108894348,
+      "val": 4.730171263217926,
+      "seconds": 0.039
+    },
+    {
+      "step": 100,
+      "train": 2.8564209938049316,
+      "val": 2.86334690451622,
+      "seconds": 0.376
+    },
+    {
+      "step": 200,
+      "train": 2.53574800491333,
+      "val": 2.5531253814697266,
+      "seconds": 0.71
+    },
+    {
+      "step": 300,
+      "train": 2.5010999739170074,
+      "val": 2.523889511823654,
+      "seconds": 1.048
+    },
+    {
+      "step": 400,
+      "train": 2.4914520382881165,
+      "val": 2.5115256905555725,
+      "seconds": 1.385
+    },
+    {
+      "step": 500,
+      "train": 2.4883465468883514,
+      "val": 2.508955031633377,
+      "seconds": 1.732
+    }
+  ],
+  "eval_seed": 1339,
+  "training": {
+    "steps": 500,
+    "batch_size": 32,
+    "peak_lr": 0.03,
+    "warmup": 50,
+    "eval_interval": 100,
+    "eval_batches": 8,
+    "sample_interval": 0,
+    "sample_length": 120,
+    "sample_temperature": 1.0,
+    "sample_top_k": null,
+    "threads": 2,
+    "device": "cpu",
+    "weight_decay": 0.01,
+    "gradient_clip": 1.0
+  }
+}

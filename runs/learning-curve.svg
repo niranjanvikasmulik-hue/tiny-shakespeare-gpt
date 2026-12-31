@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" role="img">
+<title>Training and validation loss</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#263447">
+<text x="68" y="28" font-size="19" font-weight="bold">gpt learning curve</text>
+<path d="M 68 358.0 H 728" stroke="#e0e6ed"/>
+<text x="56" y="362.0" text-anchor="end" font-size="12">0</text>
+<path d="M 68 297.2 H 728" stroke="#e0e6ed"/>
+<text x="56" y="301.2" text-anchor="end" font-size="12">1</text>
+<path d="M 68 236.4 H 728" stroke="#e0e6ed"/>
+<text x="56" y="240.4" text-anchor="end" font-size="12">2</text>
+<path d="M 68 175.6 H 728" stroke="#e0e6ed"/>
+<text x="56" y="179.6" text-anchor="end" font-size="12">3</text>
+<path d="M 68 114.8 H 728" stroke="#e0e6ed"/>
+<text x="56" y="118.8" text-anchor="end" font-size="12">4</text>
+<path d="M 68 54.0 H 728" stroke="#e0e6ed"/>
+<text x="56" y="58.0" text-anchor="end" font-size="12">5</text>
+<text x="68.0" y="377" text-anchor="middle" font-size="12">0</text>
+<text x="200.0" y="377" text-anchor="middle" font-size="12">1100</text>
+<text x="332.0" y="377" text-anchor="middle" font-size="12">2200</text>
+<text x="464.0" y="377" text-anchor="middle" font-size="12">3300</text>
+<text x="596.0" y="377" text-anchor="middle" font-size="12">4400</text>
+<text x="728.0" y="377" text-anchor="middle" font-size="12">5500</text>
+<text x="398.0" y="399" text-anchor="middle" font-size="13">Training steps</text>
+<text x="18" y="206.0" transform="rotate(-90 18 206.0)" text-anchor="middle" font-size="13">Cross-entropy (nats)</text>
+<polyline points="68.0,101.7 92.0,219.0 116.0,236.6 140.0,245.2 164.0,250.1 188.0,253.5 212.0,256.3 236.0,258.3 260.0,260.2 284.0,261.7 308.0,262.6 332.0,263.5 356.0,264.4 368.0,264.5 392.0,262.3 416.0,262.6 440.0,263.5 464.0,264.3 488.0,264.8 512.0,266.2 536.0,266.4 560.0,267.3 584.0,267.9 608.0,268.5 632.0,268.9 656.0,269.6 680.0,269.8 704.0,270.1 728.0,270.3" fill="none" stroke="#1769aa" stroke-width="2.5"/>
+<polyline points="68.0,101.9 92.0,217.5 116.0,232.5 140.0,237.1 164.0,241.2 188.0,244.4 212.0,246.4 236.0,248.4 260.0,249.9 284.0,252.0 308.0,252.4 332.0,253.9 356.0,254.1 368.0,254.5 392.0,252.0 416.0,252.9 440.0,252.5 464.0,254.1 488.0,254.5 512.0,255.2 536.0,255.6 560.0,255.9 584.0,257.0 608.0,257.8 632.0,258.2 656.0,259.0 680.0,259.0 704.0,259.0 728.0,259.2" fill="none" stroke="#c25416" stroke-width="2.5"/>
+<path d="M 368.0 54 V 358" stroke="#586675" stroke-dasharray="3 4"/>
+<text x="374.0" y="68" font-size="12">Optimizer restart</text>
+<text x="68" y="420" font-size="13" fill="#1769aa">● Train</text>
+<text x="158" y="420" font-size="13" fill="#c25416">● Validation</text>
+<path d="M 68 205.5 H 728" stroke="#586675" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="280" y="420" font-size="13" fill="#586675">– – Baseline validation (2.509)</text>
+</g></svg>

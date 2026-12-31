@@ -1,0 +1,52 @@
+{
+  "model": "multi",
+  "parameters": 55968,
+  "seed": 1337,
+  "text": "data/tiny_shakespeare.txt",
+  "config": {
+    "kind": "multi",
+    "vocab_size": 65,
+    "block_size": 64,
+    "n_embd": 96,
+    "n_head": 4,
+    "n_layer": 3,
+    "dropout": 0.1
+  },
+  "history": [
+    {
+      "step": 0,
+      "train": 4.172271907329559,
+      "val": 4.175278067588806,
+      "seconds": 0.132
+    },
+    {
+      "step": 200,
+      "train": 2.3228499591350555,
+      "val": 2.3541401028633118,
+      "seconds": 5.718
+    },
+    {
+      "step": 400,
+      "train": 2.1492063105106354,
+      "val": 2.189118832349777,
+      "seconds": 11.631
+    }
+  ],
+  "eval_seed": 1339,
+  "training": {
+    "steps": 400,
+    "batch_size": 32,
+    "peak_lr": 0.003,
+    "warmup": 50,
+    "eval_interval": 200,
+    "eval_batches": 8,
+    "sample_interval": 0,
+    "sample_length": 120,
+    "sample_temperature": 1.0,
+    "sample_top_k": null,
+    "threads": 2,
+    "device": "cpu",
+    "weight_decay": 0.01,
+    "gradient_clip": 1.0
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "model": "gpt",
+  "parameters": 353472,
+  "seed": 2024,
+  "eval_seed": 1339,
+  "text": "data/tiny_shakespeare.txt",
+  "config": {
+    "kind": "gpt",
+    "vocab_size": 65,
+    "block_size": 64,
+    "n_embd": 96,
+    "n_head": 4,
+    "n_layer": 3,
+    "dropout": 0.1
+  },
+  "history": [
+    {
+      "step": 0,
+      "train": 1.5385735034942627,
+      "val": 1.702819898724556,
+      "seconds": 0.576
+    },
+    {
+      "step": 200,
+      "train": 1.5746809393167496,
+      "val": 1.7430195212364197,
+      "seconds": 38.944
+    },
+    {
+      "step": 400,
+      "train": 1.5695722103118896,
+      "val": 1.7294059991836548,
+      "seconds": 85.323
+    },
+    {
+      "step": 600,
+      "train": 1.553693026304245,
+      "val": 1.7353040277957916,
+      "seconds": 129.093
+    },
+    {
+      "step": 800,
+      "train": 1.5417942255735397,
+      "val": 1.7086281031370163,
+      "seconds": 173.011
+    },
+    {
+      "step": 1000,
+      "train": 1.5322906076908112,
+      "val": 1.7015916407108307,
+      "seconds": 216.818
+    },
+    {
+      "step": 1200,
+      "train": 1.510677009820938,
+      "val": 1.6900442391633987,
+      "seconds": 252.932
+    },
+    {
+      "step": 1400,
+      "train": 1.507151871919632,
+      "val": 1.6841078847646713,
+      "seconds": 286.461
+    },
+    {
+      "step": 1600,
+      "train": 1.4922605454921722,
+      "val": 1.6787581741809845,
+      "seconds": 319.21
+    },
+    {
+      "step": 1800,
+      "train": 1.4821263402700424,
+      "val": 1.6615469753742218,
+      "seconds": 351.723
+    },
+    {
+      "step": 2000,
+      "train": 1.4726986587047577,
+      "val": 1.6487850993871689,
+      "seconds": 383.705
+    },
+    {
+      "step": 2200,
+      "train": 1.4651587158441544,
+      "val": 1.6417070776224136,
+      "seconds": 415.427
+    },
+    {
+      "step": 2400,
+      "train": 1.4546406269073486,
+      "val": 1.6287536770105362,
+      "seconds": 458.322
+    },
+    {
+      "step": 2600,
+      "train": 1.450051262974739,
+      "val": 1.6282625049352646,
+      "seconds": 502.389
+    },
+    {
+      "step": 2800,
+      "train": 1.445561558008194,
+      "val": 1.6283141374588013,
+      "seconds": 546.453
+    },
+    {
+      "step": 3000,
+      "train": 1.4431380182504654,
+      "val": 1.6242705732584,
+      "seconds": 590.53
+    }
+  ],
+  "initialized_from": "runs/shakespeare/best.pt",
+  "training": {
+    "steps": 3000,
+    "batch_size": 32,
+    "peak_lr": 0.0015,
+    "warmup": 50,
+    "eval_interval": 200,
+    "eval_batches": 8,
+    "sample_interval": 200,
+    "sample_length": 120,
+    "sample_temperature": 1.0,
+    "sample_top_k": null,
+    "threads": 2,
+    "device": "cpu",
+    "weight_decay": 0.01,
+    "gradient_clip": 1.0
+  }
+}

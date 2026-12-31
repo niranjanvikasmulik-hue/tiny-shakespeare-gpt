@@ -1,0 +1,7 @@
+{
+  "checkpoint_step": 3000,
+  "split": "val",
+  "targets": 111539,
+  "loss_nats": 1.6340851767688862,
+  "perplexity": 5.124767595459733
+}

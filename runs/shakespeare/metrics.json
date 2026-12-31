@@ -1,0 +1,118 @@
+{
+  "model": "gpt",
+  "parameters": 353472,
+  "seed": 1337,
+  "text": "data/tiny_shakespeare.txt",
+  "config": {
+    "kind": "gpt",
+    "vocab_size": 65,
+    "block_size": 64,
+    "n_embd": 96,
+    "n_head": 4,
+    "n_layer": 3,
+    "dropout": 0.1
+  },
+  "history": [
+    {
+      "step": 0,
+      "train": 4.215857088565826,
+      "val": 4.212411105632782,
+      "seconds": 0.409
+    },
+    {
+      "step": 200,
+      "train": 2.285391926765442,
+      "val": 2.3114652931690216,
+      "seconds": 36.871
+    },
+    {
+      "step": 400,
+      "train": 1.9967827647924423,
+      "val": 2.0646502673625946,
+      "seconds": 67.023
+    },
+    {
+      "step": 600,
+      "train": 1.8554656207561493,
+      "val": 1.9889081567525864,
+      "seconds": 94.011
+    },
+    {
+      "step": 800,
+      "train": 1.7742040306329727,
+      "val": 1.9209459573030472,
+      "seconds": 122.661
+    },
+    {
+      "step": 1000,
+      "train": 1.719395935535431,
+      "val": 1.8678881078958511,
+      "seconds": 147.912
+    },
+    {
+      "step": 1200,
+      "train": 1.6734840422868729,
+      "val": 1.8361656367778778,
+      "seconds": 173.125
+    },
+    {
+      "step": 1400,
+      "train": 1.6393558531999588,
+      "val": 1.8027999848127365,
+      "seconds": 198.079
+    },
+    {
+      "step": 1600,
+      "train": 1.6077596247196198,
+      "val": 1.7772664725780487,
+      "seconds": 224.431
+    },
+    {
+      "step": 1800,
+      "train": 1.583286389708519,
+      "val": 1.7441707402467728,
+      "seconds": 251.231
+    },
+    {
+      "step": 2000,
+      "train": 1.5684358477592468,
+      "val": 1.7363534271717072,
+      "seconds": 276.972
+    },
+    {
+      "step": 2200,
+      "train": 1.5536484867334366,
+      "val": 1.7114458233118057,
+      "seconds": 301.694
+    },
+    {
+      "step": 2400,
+      "train": 1.5401513576507568,
+      "val": 1.7089344561100006,
+      "seconds": 327.257
+    },
+    {
+      "step": 2500,
+      "train": 1.5385735034942627,
+      "val": 1.702819898724556,
+      "seconds": 340.527
+    }
+  ],
+  "eval_seed": 1339,
+  "training": {
+    "steps": 2500,
+    "batch_size": 32,
+    "peak_lr": 0.003,
+    "warmup": 50,
+    "eval_interval": 200,
+    "eval_batches": 8,
+    "sample_interval": 200,
+    "sample_length": 120,
+    "sample_temperature": 1.0,
+    "sample_top_k": null,
+    "threads": 2,
+    "device": "cpu",
+    "weight_decay": 0.01,
+    "gradient_clip": 1.0
+  }
+}
